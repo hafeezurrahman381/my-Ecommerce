@@ -1,0 +1,170 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ================= SUBSCRIBE CONTAINER ================= */
+.subscribe-container {
+  max-width: 450px;
+  margin: 80px auto;
+  padding: 35px 30px;
+  background: linear-gradient(135deg, #ffffff, #f9f9f9);
+  border-radius: 16px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Heading */
+.subscribe-container h1 {
+  font-size: 28px;
+  font-weight: bold;
+  color: #F85606;
+  margin-bottom: 10px;
+}
+
+/* Description */
+.subscribe-container p {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+/* Form */
+.subscribe-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* Label */
+.subscribe-container label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #F85606;
+  text-align: center;
+}
+
+/* Input */
+.subscribe-container input {
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  outline: none;
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+/* Input Focus */
+.subscribe-container input:focus {
+  border-color: #F85606;
+  box-shadow: 0 0 8px rgba(40, 167, 69, 0.4);
+}
+
+/* Button */
+.subscribe-container button {
+  margin-top: 10px;
+  padding: 14px;
+  background: #F85606;
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+/* Button Hover */
+.subscribe-container button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(40, 167, 69, 0.4);
+}
+
+/* Success Popup */
+.success-popup {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(1);
+  background: #F85606;
+  color: #fff;
+  padding: 35px 45px;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+  z-index: 9999;
+  animation: popupFade 0.4s ease;
+}
+
+/* Popup Text */
+.success-popup h2 {
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+.success-popup p {
+  font-size: 14px;
+  opacity: 0.95;
+}
+
+/* Popup Animation */
+@keyframes popupFade {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -60%) scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+  }
+}
+
+/* ================= RESPONSIVE ================= */
+
+/* Small phones */
+/* Small devices / phones */
+@media (max-width: 480px) {
+  .subscribe-container {
+    max-width: 90%;        /* Smaller width */
+    margin: 40px auto;     /* Center horizontally */
+    padding: 25px;         /* Equal padding on all sides */
+  }
+
+  .subscribe-container h1 {
+    font-size: 20px;
+  }
+
+  .subscribe-container p {
+    font-size: 12px;
+  }
+
+  .subscribe-container input,
+  .subscribe-container button {
+    font-size: 13px;
+    padding: 10px;
+  }
+}
+
+/* Tablets */
+@media (max-width: 768px) {
+  .subscribe-container {
+    max-width: 320px;      /* Smaller width for tablets */
+    margin: 50px auto;     /* Center horizontally */
+    padding: 25px;         /* Equal padding */
+  }
+
+  .subscribe-container h1 {
+    font-size: 22px;
+  }
+
+  .subscribe-container p {
+    font-size: 13px;
+  }
+
+  .subscribe-container input,
+  .subscribe-container button {
+    font-size: 14px;
+    padding: 12px;
+  }
+}
+

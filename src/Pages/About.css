@@ -1,0 +1,75 @@
+.about-page {
+  font-family: 'Poppins', sans-serif;
+  width: 100%;
+}
+
+/* Hero Section */
+.about-hero {
+  background: linear-gradient(135deg, #f85606, #ff8c42);
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.about-hero h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.about-hero p {
+  font-size: 18px;
+  opacity: 0.95;
+}
+
+/* Common Section */
+.about-section {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 30px 20px;
+}
+
+.about-section h2 {
+  font-size: 28px;
+  margin-bottom: 15px;
+  color: #222;
+}
+
+.about-section p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #555;
+}
+
+/* Light Background Section */
+.about-section.light {
+  background-color: #f9f9f9;
+  border-radius: 8px;
+}
+
+/* List Styling */
+.about-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.about-section ul li {
+  font-size: 16px;
+  margin-bottom: 10px;
+  color: #444;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .about-hero h1 {
+    font-size: 32px;
+  }
+
+  .about-section h2 {
+    font-size: 24px;
+  }
+
+  .about-section p,
+  .about-section ul li {
+    font-size: 15px;
+  }
+}

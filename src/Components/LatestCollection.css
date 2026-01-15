@@ -1,0 +1,159 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+.latest-collection {
+  text-align: center;
+  padding: 50px 20px;
+  background-color: #f9f9f9;
+  font-family: 'Poppins', sans-serif;
+}
+
+.latest-collection h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.latest-collection h1 span {
+  color: #F85606; /* Highlight color */
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  color: #555;
+  margin-bottom: 40px;
+}
+
+.product-grid {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.product-card {
+  background-color: #fff;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  width: 220px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+.product-image {
+  width: 100%;
+  height: 200px; /* Sab images ke liye same height */
+  border-radius: 10px;
+  margin-bottom: 15px;
+  object-fit: cover; /* Image ko crop karke fit karega, aspect ratio maintain */
+}
+
+
+.product-name {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.product-price {
+  font-weight: bold;
+  color: #F85606;
+}
+/* ================= RESPONSIVE ================= */
+
+/* Very small devices / phones */
+@media (max-width: 480px) {
+  .latest-collection h1 {
+    font-size: 1.6rem; /* smaller font for phones */
+  }
+
+  .subtitle {
+    font-size: 1rem;
+    margin-bottom: 30px;
+  }
+
+  .product-grid {
+    gap: 15px;
+  }
+
+  .product-card {
+    width: 150px;
+    padding: 15px;
+  }
+
+  .product-image {
+    height: 130px;
+  }
+}
+
+/* Tablets */
+@media (max-width: 768px) {
+  .latest-collection h1 {
+    font-size: 2rem; /* smaller font for tablets */
+  }
+
+  .subtitle {
+    font-size: 1.1rem;
+    margin-bottom: 35px;
+  }
+
+  .product-grid {
+    gap: 20px;
+  }
+
+  .product-card {
+    width: 180px;
+    padding: 18px;
+  }
+
+  .product-image {
+    height: 160px;
+  }
+}
+
+/* Laptops */
+@media (max-width: 1024px) {
+  .latest-collection h1 {
+    font-size: 2.2rem; /* slightly smaller on laptops */
+  }
+
+  .subtitle {
+    font-size: 1.15rem;
+    margin-bottom: 38px;
+  }
+
+  .product-grid {
+    gap: 25px;
+  }
+
+  .product-card {
+    width: 200px;
+  }
+
+  .product-image {
+    height: 180px;
+  }
+}
+
+/* Large desktops */
+@media (max-width: 1200px) {
+  .latest-collection h1 {
+    font-size: 2.4rem; /* slightly smaller than before */
+  }
+
+  .subtitle {
+    font-size: 1.2rem;
+    margin-bottom: 40px;
+  }
+
+  .product-card {
+    width: 220px;
+  }
+
+  .product-image {
+    height: 200px;
+  }
+}

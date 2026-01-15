@@ -1,0 +1,199 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+.best-seller {
+  text-align: center;
+  padding: 50px 20px;
+  font-family: 'Poppins', sans-serif;
+  background-color: #f9f9f9;
+}
+
+.best-seller h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.best-seller h1 span {
+  color: #F85606; /* Highlight color */
+}
+
+.para{
+  color: #555;
+}
+
+.best-seller p {
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+}
+
+.products {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.product-card {
+  background-color: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  width: 200px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.product-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.product-name {
+  font-weight: bold;
+  margin: 10px 0 5px 0;
+}
+
+.product-price {
+  color: #F85606;
+  font-weight: bold;
+}
+
+/* ================= RESPONSIVE ================= */
+
+/* Very small devices / phones */
+@media (max-width: 480px) {
+  .best-seller h1 {
+    font-size: 1.8rem; /* smaller heading */
+  }
+
+  .best-seller p {
+    font-size: 1rem;
+    margin-bottom: 20px;
+  }
+
+  .products {
+    gap: 15px;
+  }
+
+  .product-card {
+    width: 140px;
+    padding: 12px;
+  }
+
+  .product-card img {
+    height: 150px; /* smaller images */
+  }
+
+  .product-name {
+    font-size: 0.9rem;
+  }
+
+  .product-price {
+    font-size: 0.9rem;
+  }
+}
+
+/* Tablets */
+@media (max-width: 768px) {
+  .best-seller h1 {
+    font-size: 2rem;
+  }
+
+  .best-seller p {
+    font-size: 1rem;
+    margin-bottom: 25px;
+  }
+
+  .products {
+    gap: 20px;
+  }
+
+  .product-card {
+    width: 160px;
+    padding: 15px;
+  }
+
+  .product-card img {
+    height: 180px;
+  }
+
+  .product-name {
+    font-size: 1rem;
+  }
+
+  .product-price {
+    font-size: 1rem;
+  }
+}
+
+/* Laptops */
+@media (max-width: 1024px) {
+  .best-seller h1 {
+    font-size: 2.2rem;
+  }
+
+  .best-seller p {
+    font-size: 1.05rem;
+    margin-bottom: 28px;
+  }
+
+  .products {
+    gap: 25px;
+  }
+
+  .product-card {
+    width: 180px;
+    padding: 18px;
+  }
+
+  .product-card img {
+    height: 200px;
+  }
+
+  .product-name {
+    font-size: 1.05rem;
+  }
+
+  .product-price {
+    font-size: 1.05rem;
+  }
+}
+
+/* Small desktops */
+@media (max-width: 1200px) {
+  .best-seller h1 {
+    font-size: 2.4rem;
+  }
+
+  .best-seller p {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+  }
+
+  .products {
+    gap: 30px;
+  }
+
+  .product-card {
+    width: 200px;
+    padding: 20px;
+  }
+
+  .product-card img {
+    height: 250px;
+  }
+
+  .product-name {
+    font-size: 1.1rem;
+  }
+
+  .product-price {
+    font-size: 1.1rem;
+  }
+}
+
